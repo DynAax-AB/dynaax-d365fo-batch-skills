@@ -1,0 +1,57 @@
+{
+  "_note": "SYNTHETIC SAMPLE DATA. Made-up values in an illustrative layout, not an official Microsoft export format.",
+  "jobId": "5637198220",
+  "description": "Confirm sales orders - nightly",
+  "environment": "TEST",
+  "status": "Ended",
+  "batchGroup": "",
+  "createdDateTime": "2026-09-18T10:02:00",
+  "modifiedDateTime": "2026-09-18T10:20:00",
+  "runBy": "admin.test",
+  "recurrence": {
+    "pattern": "Daily",
+    "interval": 1,
+    "startDateTime": "2026-09-18T21:00:00",
+    "timeZone": "W. Europe Standard Time",
+    "endDate": null,
+    "endAfterOccurrences": null
+  },
+  "tasks": [
+    {
+      "taskId": "T1",
+      "description": "Confirm sales orders",
+      "className": "SalesFormLetter_Confirmation",
+      "company": "USMF",
+      "batchGroup": "",
+      "status": "Ended",
+      "dependsOn": [],
+      "query": {
+        "lateSelection": true,
+        "ranges": [
+          { "table": "SalesTable", "field": "SalesStatus", "value": "Open order" },
+          { "table": "SalesTable", "field": "DocumentStatus", "value": "None" }
+        ]
+      },
+      "parameters": {
+        "quantity": "All",
+        "posting": true,
+        "printConfirmation": false
+      },
+      "packedParameters": null
+    },
+    {
+      "taskId": "T2",
+      "description": "Send order confirmation notifications",
+      "className": "ContosoSalesConfirmNotifyBatch",
+      "company": "USMF",
+      "batchGroup": "",
+      "status": "Ended",
+      "dependsOn": [
+        { "taskId": "T1", "expectedStatus": "Ended" }
+      ],
+      "query": null,
+      "parameters": null,
+      "packedParameters": "<binary container - not readable>"
+    }
+  ]
+}

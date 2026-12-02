@@ -1,0 +1,16 @@
+SYNTHETIC SAMPLE DATA. Made-up log text, not copied from a real system.
+
+Batch job:  Confirm sales orders - nightly (5637412836)
+Company:    USMF
+Run start:  2026-11-12 22:00:00
+Run end:    2026-11-12 22:00:12
+
+[Info]  Task T1 'Confirm sales orders' started.
+[Info]  Task T1: 0 sales orders selected for confirmation.
+[Info]  Task T1: 0 confirmations posted.
+[Info]  Task T1 'Confirm sales orders' ended.
+[Info]  Task T2 'Send order confirmation notifications' started.
+[Info]  Task T2: nothing to send.
+[Info]  Task T2 'Send order confirmation notifications' ended.
+
+No warnings. No errors.

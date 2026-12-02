@@ -1,0 +1,28 @@
+name: Idea for a check or cause
+description: A batch job problem you see often that the skills don't catch yet.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What do people see?
+      description: The symptom, in the words people use. For example "the job ended but nothing was posted".
+    validations:
+      required: true
+  - type: textarea
+    id: cause
+    attributes:
+      label: What was the cause?
+      description: And what evidence showed it (a setting, a log line, a history pattern).
+    validations:
+      required: true
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill should catch it?
+      options:
+        - batch-job-analyzer
+        - batch-job-comparison
+        - batch-job-documentation
+        - Not sure

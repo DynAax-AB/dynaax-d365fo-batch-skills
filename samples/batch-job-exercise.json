@@ -1,0 +1,54 @@
+{
+  "_note": "SYNTHETIC SAMPLE DATA with several planted problems. Made-up values in an illustrative layout, not an official Microsoft export format.",
+  "jobId": "5637420011",
+  "description": "Post packing slips - hourly",
+  "environment": "UAT",
+  "status": "Ended",
+  "batchGroup": "",
+  "createdDateTime": "2026-09-01T08:00:00",
+  "modifiedDateTime": "2026-09-01T08:15:00",
+  "runBy": "svc.batch",
+  "recurrence": {
+    "pattern": "Hourly",
+    "interval": 1,
+    "startDateTime": "2026-09-01T09:00:00",
+    "timeZone": "UTC",
+    "endDate": "2026-10-31",
+    "endAfterOccurrences": null
+  },
+  "tasks": [
+    {
+      "taskId": "T1",
+      "description": "Post packing slips",
+      "className": "SalesFormLetter_PackingSlip",
+      "company": "USMF",
+      "batchGroup": "",
+      "status": "Ended",
+      "dependsOn": [],
+      "query": {
+        "lateSelection": true,
+        "ranges": [
+          { "table": "SalesTable", "field": "SalesStatus", "value": "Open order" },
+          { "table": "SalesTable", "field": "ShippingDateRequested", "value": "01/09/2026..30/09/2026" },
+          { "table": "SalesTable", "field": "InventSiteId", "value": "1" }
+        ]
+      },
+      "parameters": { "quantity": "Picked" },
+      "packedParameters": null
+    },
+    {
+      "taskId": "T2",
+      "description": "Print packing slip summary",
+      "className": "ContosoPackingSlipSummaryBatch",
+      "company": "USRT",
+      "batchGroup": "",
+      "status": "Didn't run",
+      "dependsOn": [
+        { "taskId": "T0", "expectedStatus": "Ended" }
+      ],
+      "query": null,
+      "parameters": null,
+      "packedParameters": "<binary container - not readable>"
+    }
+  ]
+}

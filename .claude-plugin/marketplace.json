@@ -1,0 +1,14 @@
+{
+  "name": "d365fo-batch-skills",
+  "description": "Free AI skills for Dynamics 365 F&O batch jobs.",
+  "owner": {
+    "name": "Nurlin Aberra"
+  },
+  "plugins": [
+    {
+      "name": "d365fo-batch-skills",
+      "source": "./",
+      "description": "Troubleshoot, compare and document Dynamics 365 F&O batch jobs from files you supply."
+    }
+  ]
+}

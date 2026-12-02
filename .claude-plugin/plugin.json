@@ -1,0 +1,10 @@
+{
+  "name": "d365fo-batch-skills",
+  "description": "AI skills for Dynamics 365 Finance and Supply Chain Management batch jobs, working from files you export or write down: find out why a job skipped records or stopped, compare two job setups, and write a runbook page.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Nurlin Aberra"
+  },
+  "license": "MIT",
+  "keywords": ["dynamics-365", "finance-and-operations", "d365fo", "batch-jobs", "troubleshooting"]
+}
